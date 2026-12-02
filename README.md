@@ -9,7 +9,7 @@ Package website: [release](https://rush.mlr-org.com/) \|
 <!-- badges: start -->
 
 [![r-cmd-check](https://github.com/mlr-org/rush/actions/workflows/r-cmd-check.yml/badge.svg)](https://github.com/mlr-org/rush/actions/workflows/r-cmd-check.yml)
-[![arXiv](https://img.shields.io/badge/arXiv-2606.21430-b31b1b.svg)](https://arxiv.org/abs/2606.21430)
+[![DOI](https://img.shields.io/badge/DOI-10.68365%2Fjrepstat.2026.5-blue.svg)](https://doi.org/10.68365/jrepstat.2026.5)
 [![CRAN
 Status](https://www.r-pkg.org/badges/version-ago/rush)](https://cran.r-project.org/package=rush)
 [![Mattermost](https://img.shields.io/badge/chat-mattermost-orange.svg)](https://lmmisld-lmu-stats-slds.srv.mwn.de/mlr_invite/)
@@ -75,21 +75,18 @@ Sys.setenv(RUSH_TEST_USE_REDIS = "true")
 If you use rush, please cite our paper.
 
 > Becker M, Bischl B (2026). “rush: Scalable Asynchronous Distributed
-> Computing via Shared State in R.” *arXiv preprint arXiv:2606.21430*.
-> <https://arxiv.org/abs/2606.21430>.
+> Computing via Shared State in R.” *Journal of Reproducible
+> Statistics*, *1*(5). <doi:10.68365/jrepstat.2026.5>
+> <https://doi.org/10.68365/jrepstat.2026.5>.
 
-    @misc{becker2026rush,
+    @article{becker2026rush,
       title = {rush: {{Scalable Asynchronous Distributed Computing}} via {{Shared State}} in {{R}}},
-      shorttitle = {rush},
       author = {Becker, Marc and Bischl, Bernd},
-      year = 2026,
-      month = jun,
-      number = {arXiv:2606.21430},
-      eprint = {2606.21430},
-      primaryclass = {cs.DC},
-      publisher = {arXiv},
-      doi = {10.48550/arXiv.2606.21430},
-      archiveprefix = {arXiv}
+      journal = {Journal of Reproducible Statistics},
+      year = {2026},
+      volume = {1},
+      number = {5},
+      doi = {10.68365/jrepstat.2026.5}
     }
 
 # Related Work

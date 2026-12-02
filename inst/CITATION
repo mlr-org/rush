@@ -5,8 +5,9 @@ bibentry(
     person("Marc", "Becker"),
     person("Bernd", "Bischl")
   ),
+  journal = "Journal of Reproducible Statistics",
   year = 2026,
-  journal = "arXiv preprint arXiv:2606.21430",
-  doi = "10.48550/arXiv.2606.21430",
-  url = "https://arxiv.org/abs/2606.21430"
+  volume = "1",
+  number = "5",
+  doi = "10.68365/jrepstat.2026.5"
 )
