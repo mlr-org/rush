@@ -18,9 +18,9 @@
   };
 </script><script src="../lightswitch.js"></script><script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <link href="../deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
-<script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/Roboto-0.4.10/font.css" rel="stylesheet">
-<link href="../deps/JetBrains_Mono-0.4.10/font.css" rel="stylesheet">
-<link href="../deps/Roboto_Slab-0.4.10/font.css" rel="stylesheet">
+<script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/Roboto-0.5.0/font.css" rel="stylesheet">
+<link href="../deps/JetBrains_Mono-0.5.0/font.css" rel="stylesheet">
+<link href="../deps/Roboto_Slab-0.5.0/font.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><script src="error_handling_files/libs/quarto-html/popper.min.js"></script><script src="error_handling_files/libs/quarto-html/tippy.umd.min.js"></script><link href="error_handling_files/libs/quarto-html/tippy.css" rel="stylesheet">
@@ -146,19 +146,19 @@
 <div class="sourceCode cell-code" id="cb3"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">rush</span><span class="op">$</span><span class="fu">fetch_failed_tasks</span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>            x1        x2     worker_id condition          keys
-         &lt;num&gt;     &lt;num&gt;        &lt;char&gt;    &lt;list&gt;        &lt;char&gt;
- 1: -4.4631643  4.936272 chondrite_... &lt;list[1]&gt; 4fe65c65-c...
- 2:  9.0461283 12.747851 coltish_ta... &lt;list[1]&gt; f285f56c-9...
- 3: -3.7264985 12.826786 coltish_ta... &lt;list[1]&gt; d0161667-f...
- 4:  5.8379848 13.404024 bacillopho... &lt;list[1]&gt; d465adff-f...
- 5:  3.8297013  1.224851 chondrite_... &lt;list[1]&gt; b26c34c3-a...
+<pre><code>             x1         x2     worker_id condition          keys
+          &lt;num&gt;      &lt;num&gt;        &lt;char&gt;    &lt;list&gt;        &lt;char&gt;
+ 1:  5.53931953  7.6376128 unwieldy_g... &lt;list[1]&gt; ad7f44f4-4...
+ 2:  0.14764346  0.7658808 improvised... &lt;list[1]&gt; d7f98b11-8...
+ 3:  0.47570035  6.0514808 treasonous... &lt;list[1]&gt; b1b6192f-5...
+ 4:  5.44856261 13.1321805 improvised... &lt;list[1]&gt; 55808cf6-3...
+ 5: -1.19207653  1.2422208 treasonous... &lt;list[1]&gt; f23d39c9-7...
 ---
-91:  5.7812334 13.469065 fiberglass... &lt;list[1]&gt; 2c7fade5-c...
-92:  5.7983762  4.635290 chondrite_... &lt;list[1]&gt; 954ea628-a...
-93:  8.2306490 10.928575 coltish_ta... &lt;list[1]&gt; 2a43f77b-9...
-94: -1.0249615 14.985729 bacillopho... &lt;list[1]&gt; b54fd4c7-0...
-95: -0.2081523  7.046720 chondrite_... &lt;list[1]&gt; 27125bf8-c...</code></pre>
+91:  6.42580806  4.9418094 unwieldy_g... &lt;list[1]&gt; 28a53219-8...
+92: -4.11721350  3.3806484 treasonous... &lt;list[1]&gt; 5cf55080-1...
+93: -2.38083350  1.6111736 improvised... &lt;list[1]&gt; b914ea3a-d...
+94:  0.94212325 12.0636134 improvised... &lt;list[1]&gt; b63e206e-c...
+95: -0.08911845  6.6293338 unwieldy_g... &lt;list[1]&gt; 31147fea-d...</code></pre>
 </div>
 </div>
 </section><section class="section level2"><h2 id="sec-error-handling-workers">Handling Failing Workers<a class="anchor" aria-label="anchor" href="#sec-error-handling-workers"></a>
@@ -188,8 +188,7 @@
 <div class="sourceCode cell-code" id="cb6"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">rush</span><span class="op">$</span><span class="fu">detect_lost_workers</span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] "semiparalyzed_indianskimmer_a2a984cf"
-[2] "holographic_aegeancat_6adafb05"      </code></pre>
+<pre><code>[1] "celllike_smew_baa58e38"   "forthcoming_ray_14ba490b"</code></pre>
 </div>
 </div>
 <p>When a worker fails, the state of any task it was evaluating is set to <code>"failed"</code>.</p>
@@ -197,10 +196,10 @@
 <div class="sourceCode cell-code" id="cb8"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">rush</span><span class="op">$</span><span class="fu">fetch_failed_tasks</span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>          x1        x2     worker_id condition          keys
-       &lt;num&gt;     &lt;num&gt;        &lt;char&gt;    &lt;list&gt;        &lt;char&gt;
-1:  6.700773 10.040436 semiparaly... &lt;list[1]&gt; 374ab4c6-7...
-2: -3.505790  2.119664 holographi... &lt;list[1]&gt; 40f1211f-e...</code></pre>
+<pre><code>         x1       x2     worker_id condition          keys
+      &lt;num&gt;    &lt;num&gt;        &lt;char&gt;    &lt;list&gt;        &lt;char&gt;
+1: 7.818830 6.937810 celllike_s... &lt;list[1]&gt; 935d3ecd-1...
+2: 9.014964 6.922887 forthcomin... &lt;list[1]&gt; c4e46dac-e...</code></pre>
 </div>
 </div>
 </section><section class="section level2"><h2 id="sec-debugging">Debugging<a class="anchor" aria-label="anchor" href="#sec-debugging"></a>
@@ -254,7 +253,7 @@
 <div class="sourceCode cell-code" id="cb14"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">rush</span><span class="op">$</span><span class="fu">detect_lost_workers</span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] "traumatic_ballpython_54129d14"</code></pre>
+<pre><code>[1] "autonomous_homalocephale_827160c9"</code></pre>
 </div>
 </div>
 <p>Output and message logs can be written to files via the <code>message_log</code> and <code>output_log</code> arguments.</p>
@@ -279,12 +278,12 @@
 <span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/readLines.html" class="external-link">readLines</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/file.path.html" class="external-link">file.path</a></span><span class="op">(</span><span class="va">message_log</span>, <span class="fu"><a href="https://rdrr.io/r/base/sprintf.html" class="external-link">sprintf</a></span><span class="op">(</span><span class="st">"message_%s.log"</span>, <span class="va">worker_ids</span><span class="op">[</span><span class="fl">1</span><span class="op">]</span><span class="op">)</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] "Debug message logging on worker invigorative_aracari_bf6ad28d started"</code></pre>
+<pre><code>[1] "Debug message logging on worker moronic_prairiedog_229d51fa started"</code></pre>
 </div>
 <div class="sourceCode cell-code" id="cb18"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/readLines.html" class="external-link">readLines</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/file.path.html" class="external-link">file.path</a></span><span class="op">(</span><span class="va">output_log</span>, <span class="fu"><a href="https://rdrr.io/r/base/sprintf.html" class="external-link">sprintf</a></span><span class="op">(</span><span class="st">"output_%s.log"</span>, <span class="va">worker_ids</span><span class="op">[</span><span class="fl">1</span><span class="op">]</span><span class="op">)</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] "[1] \"Debug output logging on worker invigorative_aracari_bf6ad28d started\""</code></pre>
+<pre><code>[1] "[1] \"Debug output logging on worker moronic_prairiedog_229d51fa started\""</code></pre>
 </div>
 </div>
 </section><script id="quarto-html-after-body" type="application/javascript">

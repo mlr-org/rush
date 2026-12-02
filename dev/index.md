@@ -66,22 +66,19 @@ Sys.setenv(RUSH_TEST_USE_REDIS = "true")
 If you use rush, please cite our paper.
 
 > Becker M, Bischl B (2026). “rush: Scalable Asynchronous Distributed
-> Computing via Shared State in R.” *arXiv preprint arXiv:2606.21430*.
-> <https://arxiv.org/abs/2606.21430>.
+> Computing via Shared State in R.” *Journal of Reproducible
+> Statistics*, *1*(5). <doi:10.68365/jrepstat.2026.5>
+> <https://doi.org/10.68365/jrepstat.2026.5>.
 
 ``` R
-@misc{becker2026rush,
+@article{becker2026rush,
   title = {rush: {{Scalable Asynchronous Distributed Computing}} via {{Shared State}} in {{R}}},
-  shorttitle = {rush},
   author = {Becker, Marc and Bischl, Bernd},
-  year = 2026,
-  month = jun,
-  number = {arXiv:2606.21430},
-  eprint = {2606.21430},
-  primaryclass = {cs.DC},
-  publisher = {arXiv},
-  doi = {10.48550/arXiv.2606.21430},
-  archiveprefix = {arXiv}
+  journal = {Journal of Reproducible Statistics},
+  year = {2026},
+  volume = {1},
+  number = {5},
+  doi = {10.68365/jrepstat.2026.5}
 }
 ```
 

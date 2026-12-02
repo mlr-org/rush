@@ -4,6 +4,8 @@
 
 ## rush 1.4.0
 
+CRAN release: 2026-11-20
+
 - feat: `$start_workers()` and
   [`rush_plan()`](https://rush.mlr-org.com/dev/reference/rush_plan.md)
   gain the `restart`, `launcher`, and `max_restarts` arguments to

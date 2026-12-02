@@ -18,9 +18,9 @@
   };
 </script><script src="../lightswitch.js"></script><script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <link href="../deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
-<script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/Roboto-0.4.10/font.css" rel="stylesheet">
-<link href="../deps/JetBrains_Mono-0.4.10/font.css" rel="stylesheet">
-<link href="../deps/Roboto_Slab-0.4.10/font.css" rel="stylesheet">
+<script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/Roboto-0.5.0/font.css" rel="stylesheet">
+<link href="../deps/JetBrains_Mono-0.5.0/font.css" rel="stylesheet">
+<link href="../deps/Roboto_Slab-0.5.0/font.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><script src="manager_files/libs/quarto-html/popper.min.js"></script><script src="manager_files/libs/quarto-html/tippy.umd.min.js"></script><link href="manager_files/libs/quarto-html/tippy.css" rel="stylesheet">
@@ -149,8 +149,8 @@
 <div class="cell-output cell-output-stdout">
 <pre><code>       worker_id   pid      hostname profile heartbeat restarted_from   state
           &lt;char&gt; &lt;int&gt;        &lt;char&gt;  &lt;char&gt;    &lt;lgcl&gt;         &lt;char&gt;  &lt;char&gt;
-1: commendato...  8448 runnervmcc...    &lt;NA&gt;     FALSE           &lt;NA&gt; running
-2: irrepressi...  8446 runnervmcc...    &lt;NA&gt;     FALSE           &lt;NA&gt; running</code></pre>
+1: rutherford...  9710 runnervm3l...    &lt;NA&gt;     FALSE           &lt;NA&gt; running
+2: pedantic_b...  9712 runnervm3l...    &lt;NA&gt;     FALSE           &lt;NA&gt; running</code></pre>
 </div>
 </div>
 <section class="level2"><h3 id="sec-local-stop-worker">Stopping Workers<a class="anchor" aria-label="anchor" href="#sec-local-stop-worker"></a>
@@ -166,8 +166,8 @@
 <div class="cell-output cell-output-stdout">
 <pre><code>       worker_id   pid      hostname profile heartbeat restarted_from
           &lt;char&gt; &lt;int&gt;        &lt;char&gt;  &lt;char&gt;    &lt;lgcl&gt;         &lt;char&gt;
-1: irrepressi...  8446 runnervmcc...    &lt;NA&gt;     FALSE           &lt;NA&gt;
-2: commendato...  8448 runnervmcc...    &lt;NA&gt;     FALSE           &lt;NA&gt;
+1: pedantic_b...  9712 runnervm3l...    &lt;NA&gt;     FALSE           &lt;NA&gt;
+2: rutherford...  9710 runnervm3l...    &lt;NA&gt;     FALSE           &lt;NA&gt;
         state
        &lt;char&gt;
 1:    running
@@ -208,17 +208,17 @@
 <div class="cell-output cell-output-stdout">
 <pre><code>         worker_id         x1         x2          y          keys
             &lt;char&gt;      &lt;num&gt;      &lt;num&gt;      &lt;num&gt;        &lt;char&gt;
-  1: floggable_...  1.5216635  1.9886981  14.038477 da13a5f0-7...
-  2: floggable_...  6.7297733  2.9340473  21.879072 630f0657-2...
-  3: floggable_...  6.0005898  0.3156076  19.838590 7d3e1b2f-1...
-  4: floggable_...  6.3226748 12.4001397 147.254826 84a8f579-d...
-  5: floggable_... -3.1915746  5.7102505  45.101656 8d1f3107-f...
+  1: goodly_oxp... -4.5039317  8.8618149  55.995810 c3716900-c...
+  2: goodly_oxp...  3.1948668  9.9662672  60.202245 6a64b779-e...
+  3: goodly_oxp...  4.9902875  7.4340213  50.570345 37c395ea-0...
+  4: goodly_oxp... -2.5942474  3.8441588  52.982409 95505b82-7...
+  5: goodly_oxp...  4.3720796  0.6709334   7.500716 67e85580-f...
  ---
-155: floggable_...  1.3888598  6.3094620  16.893491 a218b732-8...
-156: floggable_...  1.9019361  4.5703975   8.155312 9b5afce0-d...
-157: preliminar... -2.8873974 12.5401612   1.459356 8b65c95d-2...
-158: floggable_... -0.7470109  4.7756633  23.222156 ef751eee-e...
-159: preliminar...  2.1418294  5.0161842   8.167683 16ab2dee-2...</code></pre>
+119: extraplane...  8.3879674  6.6694474  29.419197 7235a02c-4...
+120: goodly_oxp... -0.9652401 11.6651916  31.534620 b05a0f32-4...
+121: extraplane...  5.4409544  4.1570082  25.346226 746394a4-5...
+122: goodly_oxp... -1.4763834  8.2679534  11.037254 1e1ba1c5-0...
+123: extraplane... -4.7975027  6.6436912 110.119231 27911372-a...</code></pre>
 </div>
 </div>
 <p>The <code>$stop_workers()</code> method with <code>type = "terminate"</code> sends the terminate signal.</p>
@@ -232,8 +232,8 @@
 <div class="cell-output cell-output-stdout">
 <pre><code>       worker_id   pid      hostname profile heartbeat restarted_from
           &lt;char&gt; &lt;int&gt;        &lt;char&gt;  &lt;char&gt;    &lt;lgcl&gt;         &lt;char&gt;
-1: floggable_...  8448 runnervmcc...    &lt;NA&gt;     FALSE           &lt;NA&gt;
-2: preliminar...  8446 runnervmcc...    &lt;NA&gt;     FALSE           &lt;NA&gt;
+1: extraplane...  9712 runnervm3l...    &lt;NA&gt;     FALSE           &lt;NA&gt;
+2: goodly_oxp...  9710 runnervm3l...    &lt;NA&gt;     FALSE           &lt;NA&gt;
         state
        &lt;char&gt;
 1: terminated
@@ -269,7 +269,7 @@
 <div class="sourceCode cell-code" id="cb20"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">rush</span><span class="op">$</span><span class="fu">detect_lost_workers</span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] "small_electriceel_9d09157e" "witching_sheep_bc046072"   </code></pre>
+<pre><code>[1] "fireproof_dungenesscrab_58139ab3" "riotous_caribou_03f4cdc6"        </code></pre>
 </div>
 </div>
 <div class="cell">
@@ -418,8 +418,8 @@
 <div class="cell-output cell-output-stdout">
 <pre><code>       worker_id   pid      hostname profile heartbeat restarted_from   state
           &lt;char&gt; &lt;int&gt;        &lt;char&gt;  &lt;char&gt;    &lt;lgcl&gt;         &lt;char&gt;  &lt;char&gt;
-1: arachnidan...  8715 runnervmcc...    &lt;NA&gt;     FALSE           &lt;NA&gt; running
-2: asphalt_sh...  8718 runnervmcc...    &lt;NA&gt;     FALSE           &lt;NA&gt; running</code></pre>
+1: pseudomedi...  9974 runnervm3l...    &lt;NA&gt;     FALSE           &lt;NA&gt; running
+2: communisti...  9976 runnervm3l...    &lt;NA&gt;     FALSE           &lt;NA&gt; running</code></pre>
 </div>
 </div>
 <p>Additional workers can be added to the network at any time.</p>
@@ -438,8 +438,8 @@
 <div class="cell-output cell-output-stdout">
 <pre><code>       worker_id   pid      hostname profile heartbeat restarted_from   state
           &lt;char&gt; &lt;int&gt;        &lt;char&gt;  &lt;char&gt;    &lt;lgcl&gt;         &lt;char&gt;  &lt;char&gt;
-1: arachnidan...  8715 runnervmcc...    &lt;NA&gt;     FALSE           &lt;NA&gt; running
-2: asphalt_sh...  8718 runnervmcc...    &lt;NA&gt;     FALSE           &lt;NA&gt; running</code></pre>
+1: pseudomedi...  9974 runnervm3l...    &lt;NA&gt;     FALSE           &lt;NA&gt; running
+2: communisti...  9976 runnervm3l...    &lt;NA&gt;     FALSE           &lt;NA&gt; running</code></pre>
 </div>
 </div>
 <div class="cell">

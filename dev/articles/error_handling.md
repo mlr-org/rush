@@ -66,19 +66,19 @@ reevaluation of failed tasks.
 rush$fetch_failed_tasks()
 ```
 
-                x1        x2     worker_id condition          keys
-             <num>     <num>        <char>    <list>        <char>
-     1: -4.4631643  4.936272 chondrite_... <list[1]> 4fe65c65-c...
-     2:  9.0461283 12.747851 coltish_ta... <list[1]> f285f56c-9...
-     3: -3.7264985 12.826786 coltish_ta... <list[1]> d0161667-f...
-     4:  5.8379848 13.404024 bacillopho... <list[1]> d465adff-f...
-     5:  3.8297013  1.224851 chondrite_... <list[1]> b26c34c3-a...
+                 x1         x2     worker_id condition          keys
+              <num>      <num>        <char>    <list>        <char>
+     1:  5.53931953  7.6376128 unwieldy_g... <list[1]> ad7f44f4-4...
+     2:  0.14764346  0.7658808 improvised... <list[1]> d7f98b11-8...
+     3:  0.47570035  6.0514808 treasonous... <list[1]> b1b6192f-5...
+     4:  5.44856261 13.1321805 improvised... <list[1]> 55808cf6-3...
+     5: -1.19207653  1.2422208 treasonous... <list[1]> f23d39c9-7...
     ---
-    91:  5.7812334 13.469065 fiberglass... <list[1]> 2c7fade5-c...
-    92:  5.7983762  4.635290 chondrite_... <list[1]> 954ea628-a...
-    93:  8.2306490 10.928575 coltish_ta... <list[1]> 2a43f77b-9...
-    94: -1.0249615 14.985729 bacillopho... <list[1]> b54fd4c7-0...
-    95: -0.2081523  7.046720 chondrite_... <list[1]> 27125bf8-c...
+    91:  6.42580806  4.9418094 unwieldy_g... <list[1]> 28a53219-8...
+    92: -4.11721350  3.3806484 treasonous... <list[1]> 5cf55080-1...
+    93: -2.38083350  1.6111736 improvised... <list[1]> b914ea3a-d...
+    94:  0.94212325 12.0636134 improvised... <list[1]> b63e206e-c...
+    95: -0.08911845  6.6293338 unwieldy_g... <list[1]> 31147fea-d...
 
 ## Handling Failing Workers
 
@@ -119,8 +119,7 @@ vignette](https://rush.mlr-org.com/dev/articles/manager.html#sec-script-error-ha
 rush$detect_lost_workers()
 ```
 
-    [1] "semiparalyzed_indianskimmer_a2a984cf"
-    [2] "holographic_aegeancat_6adafb05"      
+    [1] "celllike_smew_baa58e38"   "forthcoming_ray_14ba490b"
 
 When a worker fails, the state of any task it was evaluating is set to
 `"failed"`.
@@ -130,10 +129,10 @@ When a worker fails, the state of any task it was evaluating is set to
 rush$fetch_failed_tasks()
 ```
 
-              x1        x2     worker_id condition          keys
-           <num>     <num>        <char>    <list>        <char>
-    1:  6.700773 10.040436 semiparaly... <list[1]> 374ab4c6-7...
-    2: -3.505790  2.119664 holographi... <list[1]> 40f1211f-e...
+             x1       x2     worker_id condition          keys
+          <num>    <num>        <char>    <list>        <char>
+    1: 7.818830 6.937810 celllike_s... <list[1]> 935d3ecd-1...
+    2: 9.014964 6.922887 forthcomin... <list[1]> c4e46dac-e...
 
 ## Debugging
 
@@ -202,7 +201,7 @@ rush$start_workers(
 rush$detect_lost_workers()
 ```
 
-    [1] "traumatic_ballpython_54129d14"
+    [1] "autonomous_homalocephale_827160c9"
 
 Output and message logs can be written to files via the `message_log`
 and `output_log` arguments.
@@ -229,11 +228,11 @@ Sys.sleep(5)
 readLines(file.path(message_log, sprintf("message_%s.log", worker_ids[1])))
 ```
 
-    [1] "Debug message logging on worker invigorative_aracari_bf6ad28d started"
+    [1] "Debug message logging on worker moronic_prairiedog_229d51fa started"
 
 ``` r
 
 readLines(file.path(output_log, sprintf("output_%s.log", worker_ids[1])))
 ```
 
-    [1] "[1] \"Debug output logging on worker invigorative_aracari_bf6ad28d started\""
+    [1] "[1] \"Debug output logging on worker moronic_prairiedog_229d51fa started\""
