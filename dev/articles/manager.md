@@ -79,8 +79,8 @@ rush$worker_info
 
            worker_id   pid      hostname profile heartbeat restarted_from   state
               <char> <int>        <char>  <char>    <lgcl>         <char>  <char>
-    1: rutherford...  9710 runnervm3l...    <NA>     FALSE           <NA> running
-    2: pedantic_b...  9712 runnervm3l...    <NA>     FALSE           <NA> running
+    1: nonodorife...  9756 runnervm5g...    <NA>     FALSE           <NA> running
+    2: deiform_bo...  9754 runnervm5g...    <NA>     FALSE           <NA> running
 
 ### Stopping Workers
 
@@ -100,8 +100,8 @@ rush$worker_info
 
            worker_id   pid      hostname profile heartbeat restarted_from
               <char> <int>        <char>  <char>    <lgcl>         <char>
-    1: pedantic_b...  9712 runnervm3l...    <NA>     FALSE           <NA>
-    2: rutherford...  9710 runnervm3l...    <NA>     FALSE           <NA>
+    1: deiform_bo...  9754 runnervm5g...    <NA>     FALSE           <NA>
+    2: nonodorife...  9756 runnervm5g...    <NA>     FALSE           <NA>
             state
            <char>
     1:    running
@@ -149,17 +149,17 @@ rush$fetch_finished_tasks()
 
              worker_id         x1         x2          y          keys
                 <char>      <num>      <num>      <num>        <char>
-      1: goodly_oxp... -4.5039317  8.8618149  55.995810 c3716900-c...
-      2: goodly_oxp...  3.1948668  9.9662672  60.202245 6a64b779-e...
-      3: goodly_oxp...  4.9902875  7.4340213  50.570345 37c395ea-0...
-      4: goodly_oxp... -2.5942474  3.8441588  52.982409 95505b82-7...
-      5: goodly_oxp...  4.3720796  0.6709334   7.500716 67e85580-f...
+      1: giftwrappe...  7.1462251 12.2868466 138.636000 ff64437b-6...
+      2: giftwrappe...  8.6588034 11.0018602  85.838395 2623eba1-0...
+      3: giftwrappe...  1.1586275 10.9149489  57.215949 79ed12ad-6...
+      4: giftwrappe...  4.3106376  0.2659881   7.868031 88e8429a-9...
+      5: giftwrappe...  8.5125191  2.2654723   4.328615 773d0802-e...
      ---
-    119: extraplane...  8.3879674  6.6694474  29.419197 7235a02c-4...
-    120: goodly_oxp... -0.9652401 11.6651916  31.534620 b05a0f32-4...
-    121: extraplane...  5.4409544  4.1570082  25.346226 746394a4-5...
-    122: goodly_oxp... -1.4763834  8.2679534  11.037254 1e1ba1c5-0...
-    123: extraplane... -4.7975027  6.6436912 110.119231 27911372-a...
+    110: giftwrappe... -4.4655391 10.1119306  38.692755 f1a38217-e...
+    111: astraphobi...  1.4629240  7.4188506  23.079502 f67d0896-3...
+    112: giftwrappe... -3.5713613  8.5037641  24.580024 0162e908-3...
+    113: astraphobi...  6.5389915 12.7332680 154.236725 9c68323c-4...
+    114: giftwrappe...  0.7324717 13.1225252  84.691044 f437f677-9...
 
 The `$stop_workers()` method with `type = "terminate"` sends the
 terminate signal.
@@ -176,8 +176,8 @@ rush$worker_info
 
            worker_id   pid      hostname profile heartbeat restarted_from
               <char> <int>        <char>  <char>    <lgcl>         <char>
-    1: extraplane...  9712 runnervm3l...    <NA>     FALSE           <NA>
-    2: goodly_oxp...  9710 runnervm3l...    <NA>     FALSE           <NA>
+    1: astraphobi...  9754 runnervm5g...    <NA>     FALSE           <NA>
+    2: giftwrappe...  9756 runnervm5g...    <NA>     FALSE           <NA>
             state
            <char>
     1: terminated
@@ -219,7 +219,7 @@ worker_ids = rush$start_workers(
 rush$detect_lost_workers()
 ```
 
-    [1] "fireproof_dungenesscrab_58139ab3" "riotous_caribou_03f4cdc6"        
+    [1] "sedulous_spreadwing_b175530c"      "senseless_irishwolfhound_9d96da22"
 
 ``` r
 
@@ -436,8 +436,8 @@ rush$worker_info
 
            worker_id   pid      hostname profile heartbeat restarted_from   state
               <char> <int>        <char>  <char>    <lgcl>         <char>  <char>
-    1: pseudomedi...  9974 runnervm3l...    <NA>     FALSE           <NA> running
-    2: communisti...  9976 runnervm3l...    <NA>     FALSE           <NA> running
+    1: basic_kitf... 10030 runnervm5g...    <NA>     FALSE           <NA> running
+    2: fearful_ya... 10020 runnervm5g...    <NA>     FALSE           <NA> running
 
 Additional workers can be added to the network at any time.
 
@@ -458,8 +458,8 @@ rush$worker_info
 
            worker_id   pid      hostname profile heartbeat restarted_from   state
               <char> <int>        <char>  <char>    <lgcl>         <char>  <char>
-    1: pseudomedi...  9974 runnervm3l...    <NA>     FALSE           <NA> running
-    2: communisti...  9976 runnervm3l...    <NA>     FALSE           <NA> running
+    1: basic_kitf... 10030 runnervm5g...    <NA>     FALSE           <NA> running
+    2: fearful_ya... 10020 runnervm5g...    <NA>     FALSE           <NA> running
 
 ``` r
 
